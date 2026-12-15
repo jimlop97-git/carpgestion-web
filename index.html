@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpgestión · Procesos, control financiero y apps para pymes</title>
+<meta name="claude:search" content="Web corporativa de una consultora de gestión para pymes: auditoría de procesos, control de tesorería y presupuesto, escáner de documentos y apps a medida. Cabecera azul pizarra con ondas lila, ciruela y cian, maquetas de portátil, tableta y móvil, ejemplos por sector, método de trabajo, preguntas frecuentes y formulario de contacto.">
+<meta name="description" content="Carpgestión: auditoría de procesos, control financiero externo y apps a medida para pymes. Menos papeleo y más control de tu empresa, sin cambiar de programa.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="Carpgestión · Menos papeleo, más control de tu empresa">
+<meta property="og:description" content="Auditoría de procesos, control financiero y apps a medida para pymes.">
+<style>
+@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:RHT;src:url(fonts/red-hat-text-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:RHT;src:url(fonts/red-hat-text-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--deep:#1f2547;--navy:#2b3360;--slate:#4a5683;--lav:#7e83bd;--plum:#9b3082;--cyan:#1590cc;--cyand:#0b6fa3;--bg:#fff;--soft:#f3f4fa;--ink:#161b33;--mute:#4f5673;--line:#dfe2ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 RHT,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:RHD,"Segoe UI",system-ui,sans-serif;line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800;color:var(--navy)}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px RHT,sans-serif;text-decoration:none;background:var(--cyand);color:#fff;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#085c88;transform:translateY(-1px)}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
+.btn.line:hover{background:rgba(255,255,255,.1)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.ico svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:16px;min-height:72px;padding-inline:max(5vw,18px);max-width:none}
+header .brand img{height:50px;width:auto}
+header nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+header nav a{text-decoration:none;color:var(--slate);font-weight:600;padding:10px 13px;border-radius:8px;font-size:16px}
+header nav a:hover{color:var(--navy);background:var(--soft)}
+header nav a.btn{color:#fff;margin-left:8px;min-height:44px;padding:0 20px}
+header nav a.btn:hover{background:#085c88;color:#fff}
+#mb{display:none;margin-left:auto;width:48px;height:48px;border:0;border-radius:10px;background:var(--soft);cursor:pointer}
+#mb span,#mb span::before,#mb span::after{display:block;width:22px;height:2.5px;background:var(--navy);border-radius:2px;margin:auto;position:relative;transition:transform .2s}
+#mb span::before,#mb span::after{content:"";position:absolute;left:0}
+#mb span::before{top:-7px}#mb span::after{top:7px}
+header.open #mb span{background:transparent}
+header.open #mb span::before{transform:translateY(7px) rotate(45deg)}
+header.open #mb span::after{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:980px){
+ #mb{display:block}
+ header nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:10px max(5vw,18px) 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(31,37,71,.12)}
+ header.open nav{display:flex}
+ header nav a{padding:14px 6px;font-size:18px;border-bottom:1px solid var(--line);border-radius:0}
+ header nav a.btn{margin:14px 0 0;border-radius:999px;border:0}
+ header .brand img{height:44px}
+}
+</style>
+<header id="top">
+<div class="in">
+<a class="brand" href="#inicio" aria-label="Carpgestión, inicio"><img src="logo.png" alt="Carpgestión · Auditoría de procesos" width="391" height="226"></a>
+<button id="mb" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
+<nav id="menu" aria-label="Principal">
+<a href="#servicios">Servicios</a><a href="#herramientas">Herramientas</a><a href="#sectores">Sectores</a><a href="#metodo">Cómo trabajamos</a><a href="#nosotros">Quiénes somos</a><a class="btn" href="#contacto">Contacto</a>
+</nav>
+</div>
+</header>
+
+<style>
+.hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,var(--navy) 55%,#353f74 100%);color:#fff;overflow:hidden;padding-bottom:clamp(64px,9vw,130px)}
+.hero .waves{position:absolute;inset:auto 0 0 0;width:100%;height:auto;pointer-events:none}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:800;color:#fff;margin-bottom:.35em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#8fd3f5,#b7b9ec);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:#cfd4ec}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero ul{list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;color:#dfe3f5;font-size:15.5px}
+.hero li{display:flex;align-items:center;gap:8px}
+.hero li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+.devices{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(8,12,35,.45))}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.devices{max-width:620px;margin:8px auto 0}}
+</style>
+<section class="band hero" id="inicio">
+<svg class="waves" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 250 C240 170 420 150 640 210 S1040 330 1440 170 L1440 360 L0 360Z" fill="#7e83bd" opacity=".16"/>
+<path d="M0 300 C260 220 480 230 700 270 S1100 330 1440 240 L1440 360 L0 360Z" fill="#9b3082" opacity=".22"/>
+<path d="M0 330 C300 290 520 300 760 320 S1180 350 1440 300 L1440 360 L0 360Z" fill="#fff"/>
+</svg>
+<div class="in">
+<div>
+<h1>Menos papeleo, <em>más control</em> de tu empresa</h1>
+<p class="lead">Analizamos cómo trabajáis, quitamos el trabajo administrativo que sobra y os damos herramientas sencillas para saber cada semana cuánto hay en caja, qué toca pagar y cómo va el año.</p>
+<div class="acts"><a class="btn" href="#contacto">Pide un diagnóstico gratuito</a><a class="btn line" href="#herramientas">Ver herramientas</a></div>
+<ul><li>Sin cambiar de programa</li><li>Semana de prueba</li><li>Sin permanencia</li></ul>
+</div>
+<svg class="devices" viewBox="0 0 640 470" role="img" aria-label="Portátil con el panel de tesorería, tableta con el parte de trabajo y móvil escaneando un ticket">
+<defs>
+<linearGradient id="g-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eef0f8"/></linearGradient>
+<linearGradient id="g-alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7dbe8"/><stop offset="1" stop-color="#9aa1b8"/></linearGradient>
+<linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1590cc" stop-opacity=".32"/><stop offset="1" stop-color="#1590cc" stop-opacity="0"/></linearGradient>
+<linearGradient id="g-btn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b3082"/><stop offset="1" stop-color="#7e83bd"/></linearGradient>
+</defs>
+<!-- laptop -->
+<rect x="96" y="30" width="430" height="282" rx="16" fill="#151a36"/>
+<rect x="108" y="42" width="406" height="258" rx="6" fill="url(#g-scr)"/>
+<rect x="108" y="42" width="406" height="34" rx="6" fill="#2b3360"/><rect x="108" y="62" width="406" height="14" fill="#2b3360"/>
+<path d="M122 63 c10 -9 22 -9 34 -2 c-8 -3 -18 -2 -26 4z" fill="#7e83bd"/>
+<text x="162" y="64" fill="#fff" font-family="RHD,sans-serif" font-weight="700" font-size="13">MiCFO · Tesorería</text>
+<g font-family="RHT,sans-serif"><text x="124" y="100" fill="#4f5673" font-size="10">Disponible hoy</text>
+<text x="124" y="124" fill="#2b3360" font-family="RHD,sans-serif" font-weight="800" font-size="23">84.320 €</text>
+<text x="268" y="100" fill="#4f5673" font-size="10">Pagos esta semana</text>
+<text x="268" y="124" fill="#2b3360" font-family="RHD,sans-serif" font-weight="800" font-size="23">31.870 €</text>
+<rect x="414" y="94" width="86" height="34" rx="17" fill="#e3f4ec"/><text x="457" y="115" text-anchor="middle" fill="#167a4b" font-weight="600" font-size="11">Cubiertos ✓</text></g>
+<path d="M124 270 L124 226 C160 214 182 238 214 220 S270 182 302 198 S360 210 392 180 S456 160 500 168 L500 270Z" fill="url(#g-area)"/>
+<path d="M124 226 C160 214 182 238 214 220 S270 182 302 198 S360 210 392 180 S456 160 500 168" fill="none" stroke="#1590cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M124 212 L500 180" stroke="#9b3082" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="436" y="200" fill="#9b3082" font-family="RHT,sans-serif" font-size="9.5">presupuesto</text>
+<g fill="#c9cee0"><rect x="124" y="282" width="62" height="6" rx="3"/><rect x="200" y="282" width="92" height="6" rx="3"/><rect x="306" y="282" width="52" height="6" rx="3"/></g>
+<path d="M66 312 H556 L576 336 H46Z" fill="url(#g-alu)"/><rect x="46" y="336" width="530" height="9" rx="4.5" fill="#6d7592"/>
+<rect x="276" y="314" width="70" height="6" rx="3" fill="#b3b9cc"/>
+<!-- tablet -->
+<g transform="translate(14 190) rotate(-5)">
+<rect width="170" height="230" rx="16" fill="#151a36"/>
+<rect x="9" y="11" width="152" height="208" rx="8" fill="#fff"/>
+<rect x="9" y="11" width="152" height="30" rx="8" fill="#9b3082"/><rect x="9" y="30" width="152" height="11" fill="#9b3082"/>
+<text x="20" y="32" fill="#fff" font-family="RHD,sans-serif" font-weight="700" font-size="11">Parte de trabajo</text>
+<g font-family="RHT,sans-serif" font-size="9" fill="#4f5673"><text x="20" y="60">Cliente</text><text x="20" y="96">Horas</text><text x="90" y="96">Material</text></g>
+<rect x="20" y="65" width="130" height="18" rx="4" fill="#f3f4fa"/><rect x="26" y="72" width="70" height="5" rx="2.5" fill="#b9bfd4"/>
+<rect x="20" y="101" width="60" height="18" rx="4" fill="#f3f4fa"/><text x="28" y="114" font-family="RHD,sans-serif" font-weight="700" font-size="10" fill="#2b3360">3,5 h</text>
+<rect x="90" y="101" width="60" height="18" rx="4" fill="#f3f4fa"/><rect x="96" y="108" width="36" height="5" rx="2.5" fill="#b9bfd4"/>
+<rect x="20" y="128" width="62" height="44" rx="5" fill="#cfe6f3"/><path d="M24 166 l16 -18 l12 12 l8 -8 l18 14z" fill="#7e83bd"/><circle cx="70" cy="139" r="5" fill="#fff"/>
+<rect x="88" y="128" width="62" height="44" rx="5" fill="#f3f4fa" stroke="#dfe2ee"/><path d="M96 158 c8 -14 14 6 22 -6 s10 4 24 -4" stroke="#2b3360" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="96" y="168" font-family="RHT,sans-serif" font-size="7.5" fill="#4f5673">Firma cliente</text>
+<rect x="20" y="184" width="130" height="24" rx="12" fill="url(#g-btn)"/><text x="85" y="200" text-anchor="middle" fill="#fff" font-family="RHT,sans-serif" font-weight="600" font-size="10">Enviar a oficina</text>
+</g>
+<!-- phone -->
+<g transform="translate(490 168) rotate(6)">
+<rect width="128" height="246" rx="20" fill="#151a36"/>
+<rect x="8" y="10" width="112" height="226" rx="13" fill="#f6f7fb"/>
+<rect x="46" y="16" width="36" height="6" rx="3" fill="#151a36"/>
+<rect x="22" y="42" width="84" height="120" rx="4" fill="#fff" stroke="#d3d7e5"/>
+<g fill="#bcc2d6"><rect x="32" y="54" width="46" height="5" rx="2"/><rect x="32" y="68" width="62" height="4" rx="2"/><rect x="32" y="78" width="54" height="4" rx="2"/><rect x="32" y="88" width="60" height="4" rx="2"/><rect x="32" y="98" width="42" height="4" rx="2"/><rect x="32" y="108" width="56" height="4" rx="2"/></g>
+<rect x="32" y="132" width="62" height="9" rx="2" fill="#2b3360"/>
+<path d="M14 36 h15 M14 36 v15 M114 36 h-15 M114 36 v15 M14 168 h15 M14 168 v-15 M114 168 h-15 M114 168 v-15" stroke="#1590cc" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="16" y="104" width="96" height="2.5" fill="#1590cc"/>
+<rect x="20" y="182" width="88" height="32" rx="16" fill="#1590cc"/>
+<text x="64" y="202" text-anchor="middle" fill="#fff" font-family="RHT,sans-serif" font-weight="600" font-size="11">Escanear</text>
+</g>
+</svg>
+</div>
+</section>
+
+<style>
+.compat{padding-block:26px;border-bottom:1px solid var(--line)}
+.compat .in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;justify-content:center}
+.compat p{margin:0;color:var(--mute);font-size:15px}
+.compat b{font:700 18px RHD,sans-serif;color:var(--slate)}
+</style>
+<section class="band compat" aria-label="Programas compatibles"><div class="in">
+<p>Trabajamos con el programa que ya usáis:</p><b>Sage</b><b>A3</b><b>Holded</b><b>ContaSol</b><b>ERP propio</b>
+</div></section>
+
+<style>
+.prob .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:36px}
+.prob .it{background:var(--soft);border-radius:18px;padding:28px}
+.prob .it .ico{margin-bottom:16px}
+.prob .it p{color:var(--mute);margin:0}
+@media(max-width:900px){.prob .grid{grid-template-columns:minmax(0,1fr)}.prob .it{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 18px}.prob .it .ico{grid-row:span 2;margin:0}}
+</style>
+<section class="band prob"><div class="in">
+<h2>Lo que vemos en casi todas las pymes</h2>
+<p class="lead">El gerente dedica a papeles el tiempo que debería dedicar al negocio, y la información llega tarde.</p>
+<div class="grid" id="probGrid"></div>
+</div></section>
+
+<style>
+.serv{background:var(--soft)}
+.serv .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:38px}
+.card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 1px 0 var(--line),0 12px 30px rgba(43,51,96,.06);display:flex;flex-direction:column}
+.card .top{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.card h3{margin:0}
+.card p{color:var(--mute)}
+.card ul{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:8px}
+.card li{padding-left:28px;position:relative;font-weight:600;color:var(--navy);font-size:16px}
+.card li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:5px;background:var(--lav);opacity:.35}
+.card li::after{content:"";position:absolute;left:5px;top:calc(.35em + 5px);width:6px;height:6px;border-radius:2px;background:var(--plum)}
+@media(max-width:760px){.serv .grid{grid-template-columns:minmax(0,1fr)}.card{padding:24px}}
+</style>
+<section class="band serv" id="servicios"><div class="in">
+<h2>Servicios</h2>
+<p class="lead">Empezamos entendiendo vuestra forma de trabajar. Después proponemos solo lo que os ahorra tiempo o dinero de verdad.</p>
+<div class="grid" id="servGrid"></div>
+</div></section>
+
+<style>
+.tools{position:relative;background:linear-gradient(170deg,var(--deep),var(--navy));color:#fff;overflow:hidden}
+.tools h2{color:#fff}
+.tools .lead{color:#cfd4ec}
+.tools .wv{position:absolute;top:0;left:0;width:100%;height:auto;pointer-events:none}
+.tools .in{position:relative}
+.tools .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:38px}
+.pc{background:#fff;color:var(--ink);border-radius:20px;padding:30px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.pc::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--c)}
+.pc .tag{font-size:14px;font-weight:600;color:var(--c);margin:4px 0 6px}
+.pc h3{font-size:26px;color:var(--navy)}
+.pc p{color:var(--mute)}
+.pc ul{list-style:none;padding:0;margin:auto 0 0}
+.pc li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;display:flex;gap:10px;align-items:baseline}
+.pc li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}
+.ges{margin-top:24px;border-radius:20px;padding:26px 30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap}
+.ges p{margin:0;flex:1 1 340px;color:#e2e6f6;font-size:17px}
+.ges b{color:#fff;font-family:RHD,sans-serif;font-size:19px}
+@media(max-width:1020px){.tools .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools .grid .pc:last-child{grid-column:1/-1}}
+@media(max-width:680px){.tools .grid{grid-template-columns:minmax(0,1fr)}.pc{padding:24px}}
+</style>
+<section class="band tools" id="herramientas">
+<svg class="wv" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V40 C1180 120 920 130 700 80 S260 10 0 90Z" fill="#7e83bd" opacity=".12"/><path d="M0 0 H1440 V10 C1200 70 980 90 760 50 S300 -10 0 40Z" fill="#9b3082" opacity=".16"/></svg>
+<div class="in">
+<h2>Herramientas propias</h2>
+<p class="lead">Aplicaciones desarrolladas por nosotros con una idea fija: dar información y control a la empresa sin darle trabajo.</p>
+<div class="grid" id="prodGrid"></div>
+<div class="ges"><p><b>¿Eres una gestoría?</b><br>Pon el escáner con tu logo en manos de tus clientes: todos te envían la documentación igual, ordenada y en el formato que tu programa importa.</p><a class="btn" href="#contacto">Hablemos</a></div>
+</div></section>
+
+<style>
+.sect .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.sc{border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.sc:hover{border-color:var(--lav);box-shadow:0 14px 28px rgba(43,51,96,.1);transform:translateY(-2px)}
+.sc .ico{width:42px;height:42px;border-radius:12px;margin-bottom:14px}
+.sc .ico svg{width:22px;height:22px}
+.sc h3{font-size:17.5px;margin-bottom:6px;color:var(--navy)}
+.sc p{color:var(--mute);font-size:15.5px;margin:0;line-height:1.5}
+.sect .any{margin-top:22px;background:var(--soft);border-radius:16px;padding:20px 24px;color:var(--mute)}
+.sect .any b{color:var(--navy)}
+@media(max-width:1100px){.sect .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:780px){.sect .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sect .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sect" id="sectores"><div class="in">
+<h2>Una app para tu forma de trabajar</h2>
+<p class="lead">No vendemos un programa genérico. Estos son ejemplos de por dónde se suele empezar en cada tipo de negocio; tu app será la que tu empresa necesite, con tu logo y tus colores.</p>
+<div class="grid" id="sectGrid"></div>
+<p class="any"><b>Para cualquier negocio:</b> gastos y tickets por foto, fichaje legal, partes de horas y avisos de obligaciones fiscales y laborales.</p>
+</div></section>
+
+<style>
+.met{background:var(--soft)}
+.met .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;counter-reset:s}
+.met .st{position:relative;padding-right:22px}
+.met .st .n{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--plum),var(--lav));color:#fff;display:grid;place-items:center;font:800 20px RHD,sans-serif;position:relative;z-index:1;margin-bottom:16px;box-shadow:0 0 0 6px var(--soft)}
+.met .st::before{content:"";position:absolute;top:25px;left:52px;right:0;height:2px;background:linear-gradient(90deg,var(--lav),var(--line))}
+.met .st:last-child::before{display:none}
+.met .st small{display:block;font-weight:600;color:var(--cyand);margin-bottom:4px;font-size:14.5px}
+.met .st p{color:var(--mute);font-size:16px}
+.met .notes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.met .notes span{background:#fff;border-radius:999px;padding:10px 18px;font-weight:600;color:var(--navy);font-size:15.5px;box-shadow:0 1px 0 var(--line)}
+@media(max-width:900px){.met .steps{grid-template-columns:minmax(0,1fr);gap:26px}.met .st{padding:0 0 0 72px}.met .st .n{position:absolute;left:0;top:0}.met .st::before{left:25px;top:52px;bottom:-26px;right:auto;width:2px;height:auto;background:var(--line)}}
+</style>
+<section class="band met" id="metodo"><div class="in">
+<h2>Cómo trabajamos</h2>
+<p class="lead">Un proceso corto y con entregables claros. Solo te pedimos una o dos reuniones; el resto lo hacemos nosotros.</p>
+<div class="steps" id="steps"></div>
+<div class="notes"><span>El precio se cierra tras el diagnóstico</span><span>Semana de prueba</span><span>Sin permanencia</span><span>Los datos son siempre de tu empresa</span></div>
+</div></section>
+
+<style>
+.cons .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.cons .row{display:flex;flex-wrap:wrap;gap:12px}
+.cons .row span{border-radius:14px;padding:16px 20px;font:700 17px RHD,sans-serif;color:var(--navy);background:linear-gradient(135deg,#f0f1fa,#f7eef5);border:1px solid var(--line)}
+@media(max-width:900px){.cons .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cons"><div class="in">
+<div><h2>Consultoría para las decisiones importantes</h2>
+<p class="lead">Además del día a día, acompañamos a la gerencia en los momentos que marcan el futuro de la empresa.</p></div>
+<div class="row" id="consRow"></div>
+</div></section>
+
+<style>
+.nos{background:linear-gradient(180deg,#fff,var(--soft))}
+.nos .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.nos p{color:var(--mute);max-width:62ch}
+.nos .box{background:var(--navy);color:#fff;border-radius:22px;padding:30px;position:relative;overflow:hidden}
+.nos .box svg.bw{position:absolute;right:-50px;bottom:-70px;width:240px;opacity:.3}
+.nos .box div{position:relative;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)}
+.nos .box div:first-of-type{border-top:0;padding-top:0}
+.nos .box b{display:block;font:700 19px RHD,sans-serif;margin-bottom:2px}
+.nos .box span{color:#cfd4ec;font-size:16px}
+@media(max-width:900px){.nos .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band nos" id="nosotros"><div class="in">
+<div>
+<h2>Quiénes somos</h2>
+<p>Carpgestión es una consultora de gestión para pequeñas y medianas empresas. Nacimos haciendo auditoría de procesos y hoy unimos ese análisis con tecnología propia: cuando detectamos una tarea que se puede simplificar, construimos la herramienta que la resuelve.</p>
+<p>Trabajamos junto a la gerencia, como un director financiero externo, para que el empresario se centre en su negocio y mejore márgenes y eficiencia.</p>
+<p>No sustituimos a tu gestoría ni a tu programa de contabilidad: nos conectamos a ellos para que la información fluya sola.</p>
+</div>
+<div class="box">
+<svg class="bw" viewBox="0 0 260 160" aria-hidden="true"><path d="M10 120 C70 40 150 40 250 70" stroke="#7e83bd" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M20 150 C90 90 170 100 250 115" stroke="#9b3082" stroke-width="14" fill="none" stroke-linecap="round"/></svg>
+<div><b>Economista colegiado</b><span>Colegio de Economistas de Asturias, autorizado para presentar documentos por cuenta de terceros.</span></div>
+<div><b>Desarrollo propio</b><span>Diseñamos y mantenemos nuestras aplicaciones, adaptadas a cada cliente.</span></div>
+<div><b>Cerca de ti</b><span>Madrid, Guadalajara y Corredor del Henares. También en remoto.</span></div>
+</div>
+</div></section>
+
+<style>
+.faq .in{max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font:700 19px RHD,sans-serif;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--plum);border-bottom:2.5px solid var(--plum);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{color:var(--mute);margin:0 0 22px}
+</style>
+<section class="band faq" id="preguntas"><div class="in">
+<h2>Preguntas habituales</h2>
+<div id="faqList"></div>
+</div></section>
+
+<style>
+.con{position:relative;background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#353f74);color:#fff;overflow:hidden}
+.con .wv{position:absolute;inset:auto 0 0 0;width:100%;height:auto;pointer-events:none}
+.con .in{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.con h2{color:#fff}
+.con .lead{color:#cfd4ec}
+.ways{display:grid;gap:14px;margin-top:28px}
+.ways a{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.ways a:hover{background:rgba(255,255,255,.12)}
+.ways small{display:block;color:#b9c0e0;font-size:14px}
+.ways b{font:700 19px RHD,sans-serif;overflow-wrap:anywhere}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,34px);display:grid;gap:16px;box-shadow:0 30px 60px rgba(8,12,35,.35)}
+form h3{color:var(--navy);margin:0}
+label{font-weight:600;font-size:15px;display:grid;gap:6px;color:var(--navy)}
+input,textarea,select{font:16px RHT,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fafbfe;color:var(--ink);min-height:50px;width:100%}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);outline:none;background:#fff}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--mute)}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:var(--cyand)}
+.chk a{color:var(--cyand)}
+#ok{display:none;margin:0;font-weight:600;color:var(--cyand)}
+@media(max-width:900px){.con .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band con" id="contacto">
+<svg class="wv" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160 C260 90 520 90 760 150 S1160 230 1440 120 L1440 240 L0 240Z" fill="#7e83bd" opacity=".12"/><path d="M0 210 C300 160 560 170 800 200 S1200 230 1440 180 L1440 240 L0 240Z" fill="#9b3082" opacity=".18"/></svg>
+<div class="in">
+<div>
+<h2>Cuéntanos cómo trabajáis</h2>
+<p class="lead">Una primera conversación de 30 minutos, sin compromiso. Te diremos dónde se está yendo el tiempo y qué se puede automatizar.</p>
+<div class="ways">
+<a href="tel:+34644586602"><span class="ico" style="background:var(--cyand)"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Llámanos</small><b>644 586 602</b></span></a>
+<a href="mailto:administracion@carpgestion.com"><span class="ico" style="background:var(--plum)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Escríbenos</small><b>administracion@carpgestion.com</b></span></a>
+</div>
+</div>
+<form id="f" novalidate>
+<h3>Pide tu diagnóstico</h3>
+<div class="two"><label for="nom">Nombre<input id="nom" required autocomplete="name"></label><label for="emp">Empresa<input id="emp" autocomplete="organization"></label></div>
+<div class="two"><label for="mai">Correo<input id="mai" type="email" required autocomplete="email"></label><label for="tel">Teléfono<input id="tel" type="tel" autocomplete="tel"></label></div>
+<label for="int">Me interesa<select id="int"><option>Diagnóstico de procesos</option><option>MiCFO: tesorería y presupuesto</option><option>Escáner de documentos</option><option>Una app a medida</option><option>Soy una gestoría</option><option>Consultoría</option></select></label>
+<label for="msg">Mensaje<textarea id="msg" placeholder="Qué os quita más tiempo, qué programa usáis…"></textarea></label>
+<label class="chk" for="acp"><input type="checkbox" id="acp" required><span>He leído y acepto la <a href="legal.html#privacidad">política de privacidad</a>.</span></label>
+<button class="btn" type="submit">Enviar solicitud</button>
+<p id="ok" role="status"></p>
+</form>
+</div></section>
+
+<style>
+footer{background:#fff;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 40px;align-items:center}
+footer img{height:64px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer a{color:var(--slate);text-decoration:none;font-weight:600}
+footer a:hover{color:var(--cyand)}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" style="padding-block:36px"><div class="in">
+<img src="logo.png" alt="Carpgestión" width="391" height="226">
+<div>Auditoría de procesos · Control financiero · Apps para pymes<br>© <span id="yr">2026</span> Carpgestión</div>
+<nav aria-label="Legal"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a></nav>
+</div></footer>
+
+<script>
+{
+const P={
+ clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+ docs:'<path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+ puzzle:'<path d="M9 4h4v2a1.5 1.5 0 0 0 3 0V4h4v6h-2a1.5 1.5 0 0 0 0 3h2v7h-6v-2a1.5 1.5 0 0 0-3 0v2H4v-6h2a1.5 1.5 0 0 0 0-3H4V4z"/>',
+ lupa:'<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
+ euro:'<path d="M17 6.5a7 7 0 1 0 0 11"/><path d="M4 10h9M4 14h9"/>',
+ phone:'<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/>',
+ link:'<path d="M9 15l6-6"/><path d="M11 6l2-2a4 4 0 0 1 6 6l-2 2M13 18l-2 2a4 4 0 0 1-6-6l2-2"/>',
+ folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+ wrench:'<path d="M14.5 5.5a4 4 0 0 0 4.9 4.9l-9.4 9.4a2 2 0 0 1-2.8-2.8l9.4-9.4a4 4 0 0 0-2.1-2.1z"/>',
+ car:'<path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v2H3z"/><circle cx="7.5" cy="13" r="1"/><circle cx="16.5" cy="13" r="1"/>',
+ home:'<path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/>',
+ truck:'<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>',
+ broom:'<path d="M14 3l-4 9M6 13h8l2 8H4z"/>',
+ cup:'<path d="M4 8h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2M7 3v2M10 3v2M13 3v2"/>',
+ box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+ heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+ cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+ key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l2 2M15 8l2 2"/>',
+ hand:'<path d="M12 21c-4 0-7-3-7-7V9a1.5 1.5 0 0 1 3 0v3V5a1.5 1.5 0 0 1 3 0v6V4a1.5 1.5 0 0 1 3 0v7V6a1.5 1.5 0 0 1 3 0v8c0 4-3 7-8 7z"/>',
+ gest:'<path d="M4 20V8l8-5 8 5v12z"/><path d="M9 20v-6h6v6M8 10h8"/>'
+};
+const svg=(k,c)=>`<span class="ico" style="background:${c}"><svg viewBox="0 0 24 24">${P[k]}</svg></span>`;
+const $=id=>document.getElementById(id);
+
+$('probGrid').innerHTML=[
+ ['clock','#4a5683','La contabilidad va con meses de retraso','La gestoría cierra el trimestre semanas después. Mientras, se decide a ojo: si hay para pagar, si se puede invertir, si el año va bien.'],
+ ['docs','#9b3082','Documentos por todas partes','Tickets en la guantera, facturas en el correo, albaranes en papel. Alguien tiene que juntarlos, y suele ser quien menos tiempo tiene.'],
+ ['puzzle','#0b6fa3','El programa no llega a todo','Sage, A3 o Holded hacen bien lo suyo, pero hay tareas que siguen en Excel o en una libreta porque el programa no las cubre.']
+].map(p=>`<div class="it">${svg(p[0],p[1])}<h3>${p[2]}</h3><p>${p[3]}</p></div>`).join('');
+
+$('servGrid').innerHTML=[
+ ['lupa','#4a5683','Auditoría de procesos','Revisamos con vuestro equipo cómo circulan pedidos, compras, facturas, cobros y pagos. Detectamos duplicidades, esperas y tareas manuales que se pueden eliminar.',['Mapa de procesos actual','Mejoras priorizadas por ahorro','Plan de implantación']],
+ ['euro','#9b3082','Control financiero externo','Hacemos de director financiero a tiempo parcial: presupuesto anual, seguimiento de tesorería y desviaciones, y relación con los bancos.',['Presupuesto y seguimiento mensual','Previsión de tesorería semanal','Renovación de pólizas y financiación']],
+ ['phone','#0b6fa3','Aplicaciones a medida','Cuando una tarea no la cubre vuestro programa, construimos una app sencilla que la resuelve: para la oficina, el almacén, la furgoneta o el punto de venta.',['Con el logo de tu empresa','Fotos, firma, hora y ubicación','Los datos llegan solos a la oficina']],
+ ['link','#7e83bd','Conexión con tu programa','No cambiamos lo que ya funciona. Nuestras herramientas exportan e importan ficheros en el formato de vuestro programa o de vuestra gestoría.',['Sage, A3, Holded, ContaSol y ERP propios','Sin teclear dos veces','La gestoría recibe todo ordenado']]
+].map(s=>`<div class="card"><div class="top">${svg(s[0],s[1])}<h3>${s[2]}</h3></div><p>${s[3]}</p><ul>${s[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+$('prodGrid').innerHTML=[
+ ['#1590cc','Tesorería y presupuesto','MiCFO','Tu director financiero en el bolsillo. Cada semana sabes cuánto hay disponible, qué hay que pagar y cómo va el año frente a lo previsto.',['Disponible en bancos y pólizas','Pagos y cobros de la semana','Desviaciones frente al presupuesto','En el ordenador y en el móvil']],
+ ['#9b3082','Documentación','Escáner de documentos','Foto al ticket o la factura y listo: la app lee los datos, la archiva en su sitio y la envía a la oficina o a la gestoría.',['Lectura automática de importes y fechas','Tickets, facturas y albaranes','Archivo ordenado por fecha y tipo','Formato listo para importar']],
+ ['#7e83bd','A medida','Apps para tu operativa','Pequeñas aplicaciones para tareas concretas, tan fáciles que cualquiera del equipo las usa desde el primer día.',['Partes de trabajo firmados','Compras y entregas con foto','Calendario de obligaciones','Avisos de facturas vencidas']]
+].map(p=>`<div class="pc" style="--c:${p[0]}"><span class="tag">${p[1]}</span><h3>${p[2]}</h3><p>${p[3]}</p><ul>${p[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const cs=['#4a5683','#9b3082','#0b6fa3','#7e83bd'];
+$('sectGrid').innerHTML=[
+ ['gest','Gestorías y asesorías','Tus clientes fotografían tickets y facturas con tu app, y te llegan ordenados.'],
+ ['car','Talleres de vehículos','Recepción con fotos y firma, presupuesto aprobado por móvil y aviso de coche listo.'],
+ ['wrench','Instalaciones','Medición con fotos, presupuesto en casa del cliente y parte firmado.'],
+ ['home','Obras y reformas','Partes diarios con fotos, horas y materiales; coste real de cada obra.'],
+ ['truck','Transporte y reparto','Albarán digital con firma, foto y hora de entrega.'],
+ ['broom','Limpieza y mantenimiento','Tareas por centro con foto, hora y ubicación, e informe al cliente.'],
+ ['cup','Hostelería y comercio','Cierre de caja diario con foto, inventario y pedidos a proveedores.'],
+ ['box','Distribución y almacén','Pedidos de los comerciales desde el móvil, stock y recordatorio de cobros.'],
+ ['heart','Clínicas y estética','Citas con recordatorio, ficha del cliente y consentimientos en tableta.'],
+ ['cap','Academias','Matrículas, asistencia y recibos sin papeles.'],
+ ['key','Fincas e inmobiliarias','Incidencias con fotos, seguimiento hasta su cierre y visitas registradas.'],
+ ['hand','Servicios a personas','Fichaje en cada domicilio, tareas hechas y aviso a la familia.']
+].map((s,i)=>`<div class="sc">${svg(s[0],cs[i%4])}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+$('steps').innerHTML=[
+ ['Semana 1','Diagnóstico','Una o dos visitas para ver cómo trabajáis hoy y dónde se pierden tiempo y dinero.'],
+ ['Semana 2','Propuesta','Mejoras priorizadas, qué herramienta hace falta para cada una y su precio cerrado.'],
+ ['Semanas 3 a 6','Puesta en marcha','Configuramos MiCFO o vuestra app, la conectamos con vuestro programa y formamos al equipo en su puesto.'],
+ ['Cada mes','Seguimiento','Revisión de tesorería y presupuesto con la gerencia, soporte, copias de seguridad y pequeños cambios.']
+].map((s,i)=>`<div class="st"><div class="n">${i+1}</div><small>${s[0]}</small><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+$('consRow').innerHTML=['Mejora de márgenes y beneficio','Relevo generacional','Crecimiento empresarial','Valoración de sociedades','Acuerdos comerciales y AIE'].map(x=>`<span>${x}</span>`).join('');
+
+$('faqList').innerHTML=[
+ ['¿Tengo que cambiar de programa de gestión o de gestoría?','No. Nuestras herramientas cubren lo que vuestro programa no hace y le pasan los datos en el formato que ya importa. Tu gestoría sigue siendo la misma y recibe la documentación más ordenada.'],
+ ['¿Mi equipo sabrá usar la app?','Botones grandes y un paso por pantalla. Formamos a cada persona en su puesto de trabajo.'],
+ ['¿Cuánto tiempo me va a quitar?','Solo te pedimos una o dos reuniones. El resto lo hacemos nosotros.'],
+ ['¿De quién son los datos?','Siempre de tu empresa, con contrato de encargo del tratamiento conforme a la normativa de protección de datos.'],
+ ['¿Cuánto cuesta?','Cada empresa es distinta, así que el precio se cierra después del diagnóstico, cuando sabemos qué necesitáis. Hay un alta inicial y una cuota mensual con soporte.'],
+ ['¿Y si no funciona?','Tienes una semana de prueba y no hay permanencia.']
+].map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+$('yr').textContent=new Date().getFullYear();
+
+const hd=$('top'),mb=$('mb');
+mb.addEventListener('click',()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')});
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>$(id).value.trim(),ok=$('ok');
+ ok.style.display='block';
+ if(!v('nom')||!v('mai')){ok.textContent='Indica al menos tu nombre y tu correo.';return}
+ if(!$('acp').checked){ok.textContent='Acepta la política de privacidad para continuar.';return}
+ const body=`Nombre: ${v('nom')}\nEmpresa: ${v('emp')}\nCorreo: ${v('mai')}\nTeléfono: ${v('tel')}\nMe interesa: ${v('int')}\n\n${v('msg')}`;
+ location.href='mailto:administracion@carpgestion.com?subject='+encodeURIComponent('Solicitud web: '+v('int'))+'&body='+encodeURIComponent(body);
+ ok.textContent='Se ha abierto tu programa de correo con la solicitud preparada. Si no se abre, escríbenos a administracion@carpgestion.com o llámanos al 644 586 602.';
+});
+}
+</script>
+</body>
+</html>
