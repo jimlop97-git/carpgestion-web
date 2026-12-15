@@ -4,355 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carpgestión · Procesos, control financiero y apps para pymes</title>
-<meta name="claude:search" content="Web corporativa de una consultora de gestión para pymes: auditoría de procesos, control de tesorería y presupuesto, escáner de documentos y apps a medida. Cabecera azul pizarra con ondas lila, ciruela y cian, maquetas de portátil, tableta y móvil, ejemplos por sector, método de trabajo, preguntas frecuentes y formulario de contacto.">
+<meta name="claude:search" content="Web corporativa moderna de una consultora de gestión para pymes: auditoría de procesos, control de tesorería y presupuesto, escáner de documentos y apps a medida. Portada oscura con brillos de color, tarjetas flotantes de una app de tesorería, rejilla tipo bento, carrusel de sectores, método, preguntas frecuentes y formulario de contacto.">
 <meta name="description" content="Carpgestión: auditoría de procesos, control financiero externo y apps a medida para pymes. Menos papeleo y más control de tu empresa, sin cambiar de programa.">
+<meta name="theme-color" content="#0e1230">
 <link rel="icon" href="favicon.png">
 <meta property="og:title" content="Carpgestión · Menos papeleo, más control de tu empresa">
 <meta property="og:description" content="Auditoría de procesos, control financiero y apps a medida para pymes.">
 <style>
-@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:RHD;src:url(fonts/red-hat-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:RHT;src:url(fonts/red-hat-text-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:RHT;src:url(fonts/red-hat-text-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{color-scheme:light;--deep:#1f2547;--navy:#2b3360;--slate:#4a5683;--lav:#7e83bd;--plum:#9b3082;--cyan:#1590cc;--cyand:#0b6fa3;--bg:#fff;--soft:#f3f4fa;--ink:#161b33;--mute:#4f5673;--line:#dfe2ee}
+@font-face{font-family:PJ;src:url(fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:PJ;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:PJ;src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:PJ;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:PJ;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:light;--night:#0e1230;--navy:#1d2350;--slate:#4a5683;--lav:#8a8fd6;--plum:#a33489;--cyan:#1aa3e0;--cyand:#0b6fa3;--bg:#f5f6fb;--card:#fff;--ink:#0e1230;--mute:#5a6180;--line:#e3e6f0;--r:28px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 RHT,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:RHD,"Segoe UI",system-ui,sans-serif;line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
-h2{font-size:clamp(30px,4vw,46px);font-weight:800;color:var(--navy)}
-h3{font-size:21px;font-weight:700}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 PJ,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.05;margin:0 0 .45em;letter-spacing:-.025em;font-weight:800}
+h2{font-size:clamp(32px,4.6vw,56px)}
+h3{font-size:21px;letter-spacing:-.015em;font-weight:700}
 p{margin:0 0 1em}
 img{max-width:100%;display:block}
-.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.band{padding:clamp(64px,9vw,128px) max(4vw,16px)}
 .in{max-width:1240px;margin:0 auto}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px RHT,sans-serif;text-decoration:none;background:var(--cyand);color:#fff;border:0;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{background:#085c88;transform:translateY(-1px)}
-.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
-.btn.line:hover{background:rgba(255,255,255,.1)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--cyand);background:#e6f4fb;border-radius:999px;padding:6px 14px 6px 10px;margin-bottom:18px}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px rgba(26,163,224,.2)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:60ch}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(32px,4vw,56px)}
+.head h2{max-width:16ch;margin:0}
+.head .lead{margin:0;max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px PJ,sans-serif;text-decoration:none;background:var(--cyand);color:#fff;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(11,111,163,.35)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.btn:hover svg{transform:translateX(3px)}
+.btn.glass{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.btn.glass:hover{background:rgba(255,255,255,.14)}
+.btn.light{background:#fff;color:var(--navy)}
 :focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
-.ico svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;flex:none}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
-header .in{display:flex;align-items:center;gap:16px;min-height:72px;padding-inline:max(5vw,18px);max-width:none}
-header .brand img{height:50px;width:auto}
+header{position:fixed;top:12px;left:0;right:0;z-index:30;padding-inline:max(2vw,12px)}
+header .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 10px 30px rgba(14,18,48,.16);position:relative}
+header .brand img{height:44px;width:auto}
 header nav{margin-left:auto;display:flex;align-items:center;gap:2px}
-header nav a{text-decoration:none;color:var(--slate);font-weight:600;padding:10px 13px;border-radius:8px;font-size:16px}
-header nav a:hover{color:var(--navy);background:var(--soft)}
-header nav a.btn{color:#fff;margin-left:8px;min-height:44px;padding:0 20px}
-header nav a.btn:hover{background:#085c88;color:#fff}
-#mb{display:none;margin-left:auto;width:48px;height:48px;border:0;border-radius:10px;background:var(--soft);cursor:pointer}
-#mb span,#mb span::before,#mb span::after{display:block;width:22px;height:2.5px;background:var(--navy);border-radius:2px;margin:auto;position:relative;transition:transform .2s}
+header nav a{text-decoration:none;color:var(--slate);font-weight:600;padding:10px 14px;border-radius:999px;font-size:15.5px;transition:background .2s,color .2s}
+header nav a:hover{color:var(--navy);background:rgba(29,35,80,.06)}
+header nav a.btn{color:#fff;min-height:46px;padding:0 22px;margin-left:6px;background:var(--navy)}
+header nav a.btn:hover{background:var(--navy);color:#fff;box-shadow:0 10px 20px rgba(29,35,80,.3)}
+#mb{display:none;margin-left:auto;width:48px;height:48px;border:0;border-radius:50%;background:var(--navy);cursor:pointer}
+#mb span,#mb span::before,#mb span::after{display:block;width:20px;height:2.5px;background:#fff;border-radius:2px;margin:auto;position:relative;transition:transform .25s,background .25s}
 #mb span::before,#mb span::after{content:"";position:absolute;left:0}
-#mb span::before{top:-7px}#mb span::after{top:7px}
+#mb span::before{top:-6.5px}#mb span::after{top:6.5px}
 header.open #mb span{background:transparent}
-header.open #mb span::before{transform:translateY(7px) rotate(45deg)}
-header.open #mb span::after{transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:980px){
+header.open #mb span::before{transform:translateY(6.5px) rotate(45deg)}
+header.open #mb span::after{transform:translateY(-6.5px) rotate(-45deg)}
+@media(max-width:1000px){
  #mb{display:block}
- header nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:10px max(5vw,18px) 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(31,37,71,.12)}
+ header nav{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:12px;border-radius:24px;box-shadow:0 24px 50px rgba(14,18,48,.22)}
  header.open nav{display:flex}
- header nav a{padding:14px 6px;font-size:18px;border-bottom:1px solid var(--line);border-radius:0}
- header nav a.btn{margin:14px 0 0;border-radius:999px;border:0}
- header .brand img{height:44px}
+ header nav a{padding:15px 16px;font-size:18px;border-radius:14px}
+ header nav a.btn{margin:8px 0 0}
+ header .brand img{height:40px}
 }
 </style>
-<header id="top">
-<div class="in">
+<header id="top"><div class="bar">
 <a class="brand" href="#inicio" aria-label="Carpgestión, inicio"><img src="logo.png" alt="Carpgestión · Auditoría de procesos" width="391" height="226"></a>
 <button id="mb" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
 <nav id="menu" aria-label="Principal">
-<a href="#servicios">Servicios</a><a href="#herramientas">Herramientas</a><a href="#sectores">Sectores</a><a href="#metodo">Cómo trabajamos</a><a href="#nosotros">Quiénes somos</a><a class="btn" href="#contacto">Contacto</a>
+<a href="#servicios">Servicios</a><a href="#herramientas">Herramientas</a><a href="#sectores">Sectores</a><a href="#metodo">Método</a><a href="#nosotros">Nosotros</a><a class="btn" href="#contacto">Contacto</a>
 </nav>
-</div>
-</header>
+</div></header>
 
 <style>
-.hero{position:relative;background:linear-gradient(160deg,var(--deep) 0%,var(--navy) 55%,#353f74 100%);color:#fff;overflow:hidden;padding-bottom:clamp(64px,9vw,130px)}
-.hero .waves{position:absolute;inset:auto 0 0 0;width:100%;height:auto;pointer-events:none}
-.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:800;color:#fff;margin-bottom:.35em}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,#8fd3f5,#b7b9ec);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{color:#cfd4ec}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero ul{list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;color:#dfe3f5;font-size:15.5px}
-.hero li{display:flex;align-items:center;gap:8px}
-.hero li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
-.devices{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(8,12,35,.45))}
-@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.devices{max-width:620px;margin:8px auto 0}}
+.hero{position:relative;background:var(--night);color:#fff;overflow:hidden;padding-top:clamp(130px,14vw,180px);padding-bottom:clamp(70px,9vw,120px);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 420px at 85% 20%,rgba(26,163,224,.35),transparent 70%),radial-gradient(520px 420px at 60% 95%,rgba(163,52,137,.42),transparent 70%),radial-gradient(520px 380px at 5% 10%,rgba(138,143,214,.28),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center}
+.hero .kick{background:rgba(255,255,255,.08);color:#9fdcf7;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.hero h1{font-size:clamp(42px,6.4vw,84px);margin-bottom:.3em}
+.hero h1 span{position:relative;white-space:nowrap}
+.hero h1 span svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.32em;overflow:visible}
+.hero .lead{color:#c7cbe6}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero ul{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.hero li{font-size:14.5px;font-weight:600;color:#dfe2f5;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 14px}
+.fade{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.fade.d2{animation-delay:.12s}.fade.d3{animation-delay:.24s}.fade.d4{animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.stack{position:relative;height:clamp(420px,42vw,520px)}
+.ui{position:absolute;background:#fff;color:var(--ink);border-radius:22px;padding:20px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.ui small{display:block;color:var(--mute);font-size:12.5px;font-weight:600}
+.ui .big{font-size:clamp(24px,2.5vw,34px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.u1{left:0;top:0;width:80%}
+.u1 .top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.u1 .top b{font-size:14px;display:flex;align-items:center;gap:8px}
+.u1 .top b i{width:26px;height:26px;border-radius:8px;background:var(--navy);display:grid;place-items:center}
+.u1 .top b i svg{width:16px}
+.pill{font-size:12px;font-weight:700;border-radius:999px;padding:5px 10px;background:#e2f6ec;color:#167a4b;white-space:nowrap}
+.u1 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px}
+.u1 svg.ch{width:100%;height:auto;display:block}
+.u2{right:0;top:46%;width:54%}
+.bars{display:flex;align-items:end;gap:7px;height:84px;margin-top:12px}
+.bars div{flex:1;border-radius:6px 6px 3px 3px;background:#e3e6f2}
+.bars div.on{background:linear-gradient(180deg,var(--cyan),var(--cyand))}
+.bars div.pl{background:linear-gradient(180deg,#c55fae,var(--plum))}
+.days{display:flex;gap:7px;margin-top:6px}.days span{flex:1;text-align:center;font-size:11px;color:var(--mute);font-weight:600}
+.u3{left:4%;bottom:0;width:62%;display:flex;gap:14px;align-items:center;padding:14px 16px}
+.u3 .ico{width:44px;height:44px;border-radius:12px;background:#f6e6f2;color:var(--plum)}
+.u3 .ico svg{width:22px;height:22px}
+.u3 b{font-size:14.5px;display:block;line-height:1.3}
+.float{animation:fl 7s ease-in-out infinite}
+.float.b{animation-delay:-2.3s}.float.c{animation-delay:-4.6s}
+@keyframes fl{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media(max-width:940px){.hero .in{grid-template-columns:minmax(0,1fr)}.stack{height:440px;max-width:560px;width:100%;margin:10px auto 0}}
+@media(max-width:480px){.stack{height:470px}.u1{width:94%}.u2{width:70%;top:45%}.u3{width:86%;left:0}}
 </style>
-<section class="band hero" id="inicio">
-<svg class="waves" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
-<path d="M0 250 C240 170 420 150 640 210 S1040 330 1440 170 L1440 360 L0 360Z" fill="#7e83bd" opacity=".16"/>
-<path d="M0 300 C260 220 480 230 700 270 S1100 330 1440 240 L1440 360 L0 360Z" fill="#9b3082" opacity=".22"/>
-<path d="M0 330 C300 290 520 300 760 320 S1180 350 1440 300 L1440 360 L0 360Z" fill="#fff"/>
-</svg>
-<div class="in">
+<section class="band hero" id="inicio"><div class="in">
 <div>
-<h1>Menos papeleo, <em>más control</em> de tu empresa</h1>
-<p class="lead">Analizamos cómo trabajáis, quitamos el trabajo administrativo que sobra y os damos herramientas sencillas para saber cada semana cuánto hay en caja, qué toca pagar y cómo va el año.</p>
-<div class="acts"><a class="btn" href="#contacto">Pide un diagnóstico gratuito</a><a class="btn line" href="#herramientas">Ver herramientas</a></div>
-<ul><li>Sin cambiar de programa</li><li>Semana de prueba</li><li>Sin permanencia</li></ul>
+<span class="kick fade">Consultoría + tecnología para pymes</span>
+<h1 class="fade d2">Menos papeleo, más <span>control<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C50 2 90 2 120 9 S175 18 198 6" fill="none" stroke="#1aa3e0" stroke-width="5" stroke-linecap="round"/><path d="M10 18 C60 10 110 12 190 14" fill="none" stroke="#a33489" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg></span> de tu empresa</h1>
+<p class="lead fade d3">Analizamos cómo trabajáis, quitamos el trabajo administrativo que sobra y os damos herramientas sencillas para saber cada semana cuánto hay en caja, qué toca pagar y cómo va el año.</p>
+<div class="acts fade d4"><a class="btn" href="#contacto">Pide un diagnóstico gratuito <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn glass" href="#herramientas">Ver herramientas</a></div>
+<ul class="fade d4"><li>Sin cambiar de programa</li><li>Semana de prueba</li><li>Sin permanencia</li></ul>
 </div>
-<svg class="devices" viewBox="0 0 640 470" role="img" aria-label="Portátil con el panel de tesorería, tableta con el parte de trabajo y móvil escaneando un ticket">
-<defs>
-<linearGradient id="g-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#eef0f8"/></linearGradient>
-<linearGradient id="g-alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7dbe8"/><stop offset="1" stop-color="#9aa1b8"/></linearGradient>
-<linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1590cc" stop-opacity=".32"/><stop offset="1" stop-color="#1590cc" stop-opacity="0"/></linearGradient>
-<linearGradient id="g-btn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b3082"/><stop offset="1" stop-color="#7e83bd"/></linearGradient>
-</defs>
-<!-- laptop -->
-<rect x="96" y="30" width="430" height="282" rx="16" fill="#151a36"/>
-<rect x="108" y="42" width="406" height="258" rx="6" fill="url(#g-scr)"/>
-<rect x="108" y="42" width="406" height="34" rx="6" fill="#2b3360"/><rect x="108" y="62" width="406" height="14" fill="#2b3360"/>
-<path d="M122 63 c10 -9 22 -9 34 -2 c-8 -3 -18 -2 -26 4z" fill="#7e83bd"/>
-<text x="162" y="64" fill="#fff" font-family="RHD,sans-serif" font-weight="700" font-size="13">MiCFO · Tesorería</text>
-<g font-family="RHT,sans-serif"><text x="124" y="100" fill="#4f5673" font-size="10">Disponible hoy</text>
-<text x="124" y="124" fill="#2b3360" font-family="RHD,sans-serif" font-weight="800" font-size="23">84.320 €</text>
-<text x="268" y="100" fill="#4f5673" font-size="10">Pagos esta semana</text>
-<text x="268" y="124" fill="#2b3360" font-family="RHD,sans-serif" font-weight="800" font-size="23">31.870 €</text>
-<rect x="414" y="94" width="86" height="34" rx="17" fill="#e3f4ec"/><text x="457" y="115" text-anchor="middle" fill="#167a4b" font-weight="600" font-size="11">Cubiertos ✓</text></g>
-<path d="M124 270 L124 226 C160 214 182 238 214 220 S270 182 302 198 S360 210 392 180 S456 160 500 168 L500 270Z" fill="url(#g-area)"/>
-<path d="M124 226 C160 214 182 238 214 220 S270 182 302 198 S360 210 392 180 S456 160 500 168" fill="none" stroke="#1590cc" stroke-width="3.2" stroke-linecap="round"/>
-<path d="M124 212 L500 180" stroke="#9b3082" stroke-width="1.6" stroke-dasharray="6 5"/>
-<text x="436" y="200" fill="#9b3082" font-family="RHT,sans-serif" font-size="9.5">presupuesto</text>
-<g fill="#c9cee0"><rect x="124" y="282" width="62" height="6" rx="3"/><rect x="200" y="282" width="92" height="6" rx="3"/><rect x="306" y="282" width="52" height="6" rx="3"/></g>
-<path d="M66 312 H556 L576 336 H46Z" fill="url(#g-alu)"/><rect x="46" y="336" width="530" height="9" rx="4.5" fill="#6d7592"/>
-<rect x="276" y="314" width="70" height="6" rx="3" fill="#b3b9cc"/>
-<!-- tablet -->
-<g transform="translate(14 190) rotate(-5)">
-<rect width="170" height="230" rx="16" fill="#151a36"/>
-<rect x="9" y="11" width="152" height="208" rx="8" fill="#fff"/>
-<rect x="9" y="11" width="152" height="30" rx="8" fill="#9b3082"/><rect x="9" y="30" width="152" height="11" fill="#9b3082"/>
-<text x="20" y="32" fill="#fff" font-family="RHD,sans-serif" font-weight="700" font-size="11">Parte de trabajo</text>
-<g font-family="RHT,sans-serif" font-size="9" fill="#4f5673"><text x="20" y="60">Cliente</text><text x="20" y="96">Horas</text><text x="90" y="96">Material</text></g>
-<rect x="20" y="65" width="130" height="18" rx="4" fill="#f3f4fa"/><rect x="26" y="72" width="70" height="5" rx="2.5" fill="#b9bfd4"/>
-<rect x="20" y="101" width="60" height="18" rx="4" fill="#f3f4fa"/><text x="28" y="114" font-family="RHD,sans-serif" font-weight="700" font-size="10" fill="#2b3360">3,5 h</text>
-<rect x="90" y="101" width="60" height="18" rx="4" fill="#f3f4fa"/><rect x="96" y="108" width="36" height="5" rx="2.5" fill="#b9bfd4"/>
-<rect x="20" y="128" width="62" height="44" rx="5" fill="#cfe6f3"/><path d="M24 166 l16 -18 l12 12 l8 -8 l18 14z" fill="#7e83bd"/><circle cx="70" cy="139" r="5" fill="#fff"/>
-<rect x="88" y="128" width="62" height="44" rx="5" fill="#f3f4fa" stroke="#dfe2ee"/><path d="M96 158 c8 -14 14 6 22 -6 s10 4 24 -4" stroke="#2b3360" stroke-width="2" fill="none" stroke-linecap="round"/>
-<text x="96" y="168" font-family="RHT,sans-serif" font-size="7.5" fill="#4f5673">Firma cliente</text>
-<rect x="20" y="184" width="130" height="24" rx="12" fill="url(#g-btn)"/><text x="85" y="200" text-anchor="middle" fill="#fff" font-family="RHT,sans-serif" font-weight="600" font-size="10">Enviar a oficina</text>
-</g>
-<!-- phone -->
-<g transform="translate(490 168) rotate(6)">
-<rect width="128" height="246" rx="20" fill="#151a36"/>
-<rect x="8" y="10" width="112" height="226" rx="13" fill="#f6f7fb"/>
-<rect x="46" y="16" width="36" height="6" rx="3" fill="#151a36"/>
-<rect x="22" y="42" width="84" height="120" rx="4" fill="#fff" stroke="#d3d7e5"/>
-<g fill="#bcc2d6"><rect x="32" y="54" width="46" height="5" rx="2"/><rect x="32" y="68" width="62" height="4" rx="2"/><rect x="32" y="78" width="54" height="4" rx="2"/><rect x="32" y="88" width="60" height="4" rx="2"/><rect x="32" y="98" width="42" height="4" rx="2"/><rect x="32" y="108" width="56" height="4" rx="2"/></g>
-<rect x="32" y="132" width="62" height="9" rx="2" fill="#2b3360"/>
-<path d="M14 36 h15 M14 36 v15 M114 36 h-15 M114 36 v15 M14 168 h15 M14 168 v-15 M114 168 h-15 M114 168 v-15" stroke="#1590cc" stroke-width="3" fill="none" stroke-linecap="round"/>
-<rect x="16" y="104" width="96" height="2.5" fill="#1590cc"/>
-<rect x="20" y="182" width="88" height="32" rx="16" fill="#1590cc"/>
-<text x="64" y="202" text-anchor="middle" fill="#fff" font-family="RHT,sans-serif" font-weight="600" font-size="11">Escanear</text>
-</g>
-</svg>
+<div class="stack fade d3" role="img" aria-label="Ejemplo de la app MiCFO: saldo disponible, pagos de la semana y un ticket escaneado">
+<div class="ui u1 float">
+<div class="top"><b><i><svg viewBox="0 0 24 24" fill="none" stroke="#8a8fd6" stroke-width="3" stroke-linecap="round"><path d="M3 15c5-8 11-8 18-4"/></svg></i>MiCFO · Tesorería</b><span class="pill">Pagos cubiertos</span></div>
+<div class="row"><div><small>Disponible hoy</small><div class="big">84.320 €</div></div><div><small>Pagos esta semana</small><div class="big">31.870 €</div></div></div>
+<svg class="ch" viewBox="0 0 300 90" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1aa3e0" stop-opacity=".3"/><stop offset="1" stop-color="#1aa3e0" stop-opacity="0"/></linearGradient></defs><path d="M0 70 C30 62 45 78 75 64 S120 30 150 42 S200 50 225 26 S270 14 300 18 V90 H0Z" fill="url(#ga)"/><path d="M0 70 C30 62 45 78 75 64 S120 30 150 42 S200 50 225 26 S270 14 300 18" fill="none" stroke="#1aa3e0" stroke-width="3" stroke-linecap="round"/><path d="M0 58 L300 30" stroke="#a33489" stroke-width="1.5" stroke-dasharray="5 5"/><circle cx="296" cy="18" r="5" fill="#1aa3e0" stroke="#fff" stroke-width="2"/></svg>
 </div>
-</section>
-
-<style>
-.compat{padding-block:26px;border-bottom:1px solid var(--line)}
-.compat .in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;justify-content:center}
-.compat p{margin:0;color:var(--mute);font-size:15px}
-.compat b{font:700 18px RHD,sans-serif;color:var(--slate)}
-</style>
-<section class="band compat" aria-label="Programas compatibles"><div class="in">
-<p>Trabajamos con el programa que ya usáis:</p><b>Sage</b><b>A3</b><b>Holded</b><b>ContaSol</b><b>ERP propio</b>
+<div class="ui u2 float b"><small>Pagos previstos por día</small><div class="bars"><div style="height:40%"></div><div class="on" style="height:78%"></div><div style="height:30%"></div><div class="pl" style="height:92%"></div><div class="on" style="height:55%"></div></div><div class="days"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span></div></div>
+<div class="ui u3 float c"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/></svg></span><span><b>Ticket escaneado · 46,20 €</b><small>Enviado a la gestoría</small></span></div>
+</div>
 </div></section>
 
 <style>
-.prob .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:36px}
-.prob .it{background:var(--soft);border-radius:18px;padding:28px}
-.prob .it .ico{margin-bottom:16px}
-.prob .it p{color:var(--mute);margin:0}
-@media(max-width:900px){.prob .grid{grid-template-columns:minmax(0,1fr)}.prob .it{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 18px}.prob .it .ico{grid-row:span 2;margin:0}}
+.marq{background:#fff;border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden}
+.marq .t{display:flex;width:max-content;gap:14px;animation:mq 45s linear infinite}
+.marq:hover .t{animation-play-state:paused}
+.marq span{flex:none;font-weight:700;color:var(--slate);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:15px;background:var(--bg)}
+.marq span b{color:var(--cyand)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-label="Programas compatibles y sectores"><div class="t" id="mq"></div></div>
+
+<style>
+.prob .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pb{background:var(--card);border-radius:var(--r);padding:32px;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.pb:hover{transform:translateY(-4px);box-shadow:0 24px 40px rgba(14,18,48,.08)}
+.pb .ico{margin-bottom:22px}
+.pb p{color:var(--mute);margin:0}
+@media(max-width:900px){.prob .grid{grid-template-columns:minmax(0,1fr)}.pb{padding:26px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 18px}.pb .ico{grid-row:span 2;margin:0}}
 </style>
 <section class="band prob"><div class="in">
-<h2>Lo que vemos en casi todas las pymes</h2>
-<p class="lead">El gerente dedica a papeles el tiempo que debería dedicar al negocio, y la información llega tarde.</p>
+<div class="head"><h2>Lo que vemos en casi todas las pymes</h2><p class="lead">El gerente dedica a papeles el tiempo que debería dedicar al negocio, y la información llega tarde.</p></div>
 <div class="grid" id="probGrid"></div>
 </div></section>
 
 <style>
-.serv{background:var(--soft)}
-.serv .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:38px}
-.card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 1px 0 var(--line),0 12px 30px rgba(43,51,96,.06);display:flex;flex-direction:column}
-.card .top{display:flex;align-items:center;gap:16px;margin-bottom:12px}
-.card h3{margin:0}
-.card p{color:var(--mute)}
-.card ul{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:8px}
-.card li{padding-left:28px;position:relative;font-weight:600;color:var(--navy);font-size:16px}
-.card li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:5px;background:var(--lav);opacity:.35}
-.card li::after{content:"";position:absolute;left:5px;top:calc(.35em + 5px);width:6px;height:6px;border-radius:2px;background:var(--plum)}
-@media(max-width:760px){.serv .grid{grid-template-columns:minmax(0,1fr)}.card{padding:24px}}
+.serv{background:#fff}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.bx{border-radius:var(--r);padding:clamp(26px,3vw,38px);background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.bx:hover{transform:translateY(-4px);box-shadow:0 24px 40px rgba(14,18,48,.08)}
+.bx .ico{margin-bottom:20px}
+.bx p{color:var(--mute);position:relative}
+.bx h3{font-size:clamp(21px,2vw,26px);position:relative}
+.bx ul{list-style:none;padding:0;margin:auto 0 0;display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.bx li{font-size:14px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.bx.s1{grid-column:span 4;background:var(--navy);color:#fff;border:0}
+.bx.s1 p{color:#c7cbe6;max-width:52ch}
+.bx.s1 li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#fff}
+.bx.s1::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(26,163,224,.4),transparent 65%)}
+.bx.s2{grid-column:span 2}
+.bx.s3,.bx.s4{grid-column:span 3}
+@media(max-width:980px){.bx.s1,.bx.s2,.bx.s3,.bx.s4{grid-column:span 3}}
+@media(max-width:680px){.bento{grid-template-columns:minmax(0,1fr)}.bx.s1,.bx.s2,.bx.s3,.bx.s4{grid-column:auto}}
 </style>
 <section class="band serv" id="servicios"><div class="in">
-<h2>Servicios</h2>
-<p class="lead">Empezamos entendiendo vuestra forma de trabajar. Después proponemos solo lo que os ahorra tiempo o dinero de verdad.</p>
-<div class="grid" id="servGrid"></div>
+<div class="head"><div><span class="kick">Servicios</span><h2>Primero entendemos, después simplificamos</h2></div><p class="lead">Proponemos solo lo que os ahorra tiempo o dinero de verdad, y lo conectamos con lo que ya usáis.</p></div>
+<div class="bento" id="servGrid"></div>
 </div></section>
 
 <style>
-.tools{position:relative;background:linear-gradient(170deg,var(--deep),var(--navy));color:#fff;overflow:hidden}
-.tools h2{color:#fff}
-.tools .lead{color:#cfd4ec}
-.tools .wv{position:absolute;top:0;left:0;width:100%;height:auto;pointer-events:none}
-.tools .in{position:relative}
-.tools .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:38px}
-.pc{background:#fff;color:var(--ink);border-radius:20px;padding:30px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-.pc::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--c)}
-.pc .tag{font-size:14px;font-weight:600;color:var(--c);margin:4px 0 6px}
-.pc h3{font-size:26px;color:var(--navy)}
-.pc p{color:var(--mute)}
-.pc ul{list-style:none;padding:0;margin:auto 0 0}
-.pc li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;display:flex;gap:10px;align-items:baseline}
-.pc li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}
-.ges{margin-top:24px;border-radius:20px;padding:26px 30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap}
-.ges p{margin:0;flex:1 1 340px;color:#e2e6f6;font-size:17px}
-.ges b{color:#fff;font-family:RHD,sans-serif;font-size:19px}
-@media(max-width:1020px){.tools .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools .grid .pc:last-child{grid-column:1/-1}}
-@media(max-width:680px){.tools .grid{grid-template-columns:minmax(0,1fr)}.pc{padding:24px}}
+.tools{position:relative;background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
+.tools::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 400px at 10% 0%,rgba(163,52,137,.32),transparent 70%),radial-gradient(600px 460px at 100% 100%,rgba(26,163,224,.26),transparent 70%)}
+.tools .kick,.cbox .kick{background:rgba(255,255,255,.08);color:#9fdcf7}
+.tools .lead{color:#c7cbe6}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tc{border-radius:var(--r);padding:clamp(26px,3vw,34px);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;transition:background .25s,transform .25s}
+.tc:hover{background:rgba(255,255,255,.08);transform:translateY(-4px)}
+.tc .tag{font-size:13px;font-weight:700;color:var(--c);margin-bottom:8px}
+.tc h3{font-size:clamp(26px,2.6vw,32px);color:#fff}
+.tc p{color:#c7cbe6}
+.tc .shot{border-radius:18px;background:#fff;color:var(--ink);padding:16px;margin:6px 0 22px;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.tc ul{list-style:none;padding:0;margin:auto 0 0}
+.tc li{padding:11px 0;border-top:1px solid rgba(255,255,255,.1);font-size:15.5px;display:flex;gap:12px;align-items:center;color:#e6e8f6}
+.tc li svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--c);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.mini{display:grid;gap:9px}
+.mini .r{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px;font-weight:600}
+.mini .r i{font-style:normal;color:var(--mute);font-weight:500;text-align:right}
+.mini .bar{height:8px;border-radius:99px;background:#e9ebf4;overflow:hidden}.mini .bar b{display:block;height:100%;border-radius:99px}
+.ges{margin-top:18px;border-radius:var(--r);padding:clamp(24px,3vw,34px);background:linear-gradient(120deg,rgba(163,52,137,.5),rgba(26,163,224,.32));border:1px solid rgba(255,255,255,.14);display:flex;gap:18px 32px;align-items:center;flex-wrap:wrap}
+.ges p{margin:0;flex:1 1 360px;color:#f0f1fb;font-size:17.5px}
+.ges b{display:block;color:#fff;font-size:22px;letter-spacing:-.02em;margin-bottom:4px}
+@media(max-width:1020px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}.tg .tc:last-child{grid-column:1/-1}}
+@media(max-width:680px){.tg{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band tools" id="herramientas">
-<svg class="wv" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V40 C1180 120 920 130 700 80 S260 10 0 90Z" fill="#7e83bd" opacity=".12"/><path d="M0 0 H1440 V10 C1200 70 980 90 760 50 S300 -10 0 40Z" fill="#9b3082" opacity=".16"/></svg>
-<div class="in">
-<h2>Herramientas propias</h2>
-<p class="lead">Aplicaciones desarrolladas por nosotros con una idea fija: dar información y control a la empresa sin darle trabajo.</p>
-<div class="grid" id="prodGrid"></div>
-<div class="ges"><p><b>¿Eres una gestoría?</b><br>Pon el escáner con tu logo en manos de tus clientes: todos te envían la documentación igual, ordenada y en el formato que tu programa importa.</p><a class="btn" href="#contacto">Hablemos</a></div>
+<section class="band tools" id="herramientas"><div class="in">
+<div class="head"><div><span class="kick">Herramientas propias</span><h2>Información y control, sin trabajo extra</h2></div><p class="lead">Aplicaciones desarrolladas por nosotros, en el ordenador y en el móvil, con una idea fija: que la empresa no tenga que hacer nada nuevo.</p></div>
+<div class="tg">
+<div class="tc" style="--c:#4fc3f7"><span class="tag">Tesorería y presupuesto</span><h3>MiCFO</h3><p>Tu director financiero en el bolsillo: cada semana sabes cuánto hay, qué hay que pagar y cómo va el año.</p>
+<div class="shot mini" aria-hidden="true"><div class="r">Ventas <i>94 % del presupuesto</i></div><div class="bar"><b style="width:94%;background:var(--cyan)"></b></div><div class="r">Gastos <i>102 % del presupuesto</i></div><div class="bar"><b style="width:100%;background:var(--plum)"></b></div><div class="r">Margen <i>en objetivo</i></div><div class="bar"><b style="width:76%;background:var(--lav)"></b></div></div>
+<ul data-l="Disponible en bancos y pólizas|Pagos y cobros de la semana|Desviaciones frente al presupuesto"></ul></div>
+<div class="tc" style="--c:#e07cc8"><span class="tag">Documentación</span><h3>Escáner</h3><p>Foto al ticket o la factura: la app lee los datos, la archiva en su sitio y la envía a la oficina o a la gestoría.</p>
+<div class="shot mini" aria-hidden="true"><div class="r">Fecha <i>12/12/2026</i></div><div class="r">Proveedor <i>Gasolinera</i></div><div class="r">Total <i>46,20 €</i></div><div class="r">IVA <i>8,02 €</i></div></div>
+<ul data-l="Lectura automática de importes y fechas|Tickets, facturas y albaranes|Formato listo para importar"></ul></div>
+<div class="tc" style="--c:#b3b7f2"><span class="tag">A medida</span><h3>Apps para tu operativa</h3><p>Pequeñas aplicaciones para tareas concretas, tan fáciles que cualquiera del equipo las usa desde el primer día.</p>
+<div class="shot mini" aria-hidden="true"><div class="r">Parte de trabajo <i>firmado</i></div><div class="r">Horas <i>3,5 h</i></div><div class="r">Fotos <i>4 adjuntas</i></div><div class="r">Estado <i>enviado a oficina</i></div></div>
+<ul data-l="Con el logo de tu empresa|Fotos, firma, hora y ubicación|Obligaciones y avisos de cobro"></ul></div>
+</div>
+<div class="ges"><p><b>¿Eres una gestoría?</b>Pon el escáner con tu logo en manos de tus clientes: todos te envían la documentación igual, ordenada y en el formato que tu programa importa.</p><a class="btn light" href="#contacto">Hablemos <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div></section>
 
 <style>
-.sect .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
-.sc{border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,box-shadow .2s,transform .2s}
-.sc:hover{border-color:var(--lav);box-shadow:0 14px 28px rgba(43,51,96,.1);transform:translateY(-2px)}
-.sc .ico{width:42px;height:42px;border-radius:12px;margin-bottom:14px}
+.sect .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;transition:transform .25s,box-shadow .25s}
+.sc:hover{transform:translateY(-4px);box-shadow:0 20px 36px rgba(14,18,48,.08)}
+.sc .ico{width:44px;height:44px;border-radius:14px;margin-bottom:16px}
 .sc .ico svg{width:22px;height:22px}
-.sc h3{font-size:17.5px;margin-bottom:6px;color:var(--navy)}
-.sc p{color:var(--mute);font-size:15.5px;margin:0;line-height:1.5}
-.sect .any{margin-top:22px;background:var(--soft);border-radius:16px;padding:20px 24px;color:var(--mute)}
+.sc h3{font-size:17.5px;margin-bottom:6px}
+.sc p{color:var(--mute);font-size:15px;margin:0;line-height:1.5}
+.sect .any{margin-top:16px;border-radius:22px;padding:20px 24px;background:#fff;border:1px dashed #c9cde0;color:var(--mute)}
 .sect .any b{color:var(--navy)}
+.sw{display:none;gap:8px;justify-content:flex-end;margin-top:4px}
+.sw button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center}
+.sw svg{width:20px;height:20px;fill:none;stroke:var(--navy);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:1100px){.sect .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:780px){.sect .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.sect .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.sect .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*max(4vw,16px));padding:4px max(4vw,16px) 14px;scroll-padding-inline:max(4vw,16px);scrollbar-width:none}.sect .grid::-webkit-scrollbar{display:none}.sc{flex:0 0 74%;scroll-snap-align:start}.sw{display:flex}}
 </style>
 <section class="band sect" id="sectores"><div class="in">
-<h2>Una app para tu forma de trabajar</h2>
-<p class="lead">No vendemos un programa genérico. Estos son ejemplos de por dónde se suele empezar en cada tipo de negocio; tu app será la que tu empresa necesite, con tu logo y tus colores.</p>
+<div class="head"><div><span class="kick">Sectores</span><h2>Una app para tu forma de trabajar</h2></div><p class="lead">No vendemos un programa genérico. Son ejemplos de por dónde se suele empezar; tu app será la que tu empresa necesite, con tu logo y tus colores.</p></div>
 <div class="grid" id="sectGrid"></div>
+<div class="sw"><button id="sp" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button id="sn" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
 <p class="any"><b>Para cualquier negocio:</b> gastos y tickets por foto, fichaje legal, partes de horas y avisos de obligaciones fiscales y laborales.</p>
 </div></section>
 
 <style>
-.met{background:var(--soft)}
-.met .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;counter-reset:s}
-.met .st{position:relative;padding-right:22px}
-.met .st .n{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--plum),var(--lav));color:#fff;display:grid;place-items:center;font:800 20px RHD,sans-serif;position:relative;z-index:1;margin-bottom:16px;box-shadow:0 0 0 6px var(--soft)}
-.met .st::before{content:"";position:absolute;top:25px;left:52px;right:0;height:2px;background:linear-gradient(90deg,var(--lav),var(--line))}
-.met .st:last-child::before{display:none}
-.met .st small{display:block;font-weight:600;color:var(--cyand);margin-bottom:4px;font-size:14.5px}
-.met .st p{color:var(--mute);font-size:16px}
-.met .notes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.met .notes span{background:#fff;border-radius:999px;padding:10px 18px;font-weight:600;color:var(--navy);font-size:15.5px;box-shadow:0 1px 0 var(--line)}
-@media(max-width:900px){.met .steps{grid-template-columns:minmax(0,1fr);gap:26px}.met .st{padding:0 0 0 72px}.met .st .n{position:absolute;left:0;top:0}.met .st::before{left:25px;top:52px;bottom:-26px;right:auto;width:2px;height:auto;background:var(--line)}}
+.met{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.st{border-radius:var(--r);padding:30px 26px;background:var(--bg);border:1px solid var(--line);position:relative}
+.st .n{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff;margin-bottom:22px;background:var(--c)}
+.st small{display:block;font-weight:700;color:var(--cyand);margin-bottom:4px;font-size:14px}
+.st p{color:var(--mute);font-size:16px;margin:0}
+.st:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50px;width:10px;height:10px;border-top:2.5px solid #c3c7dc;border-right:2.5px solid #c3c7dc;transform:rotate(45deg);z-index:1}
+.notes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.notes span{border-radius:999px;padding:10px 18px;font-weight:700;color:var(--navy);font-size:15px;background:#eef0fb}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.st::after{display:none}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band met" id="metodo"><div class="in">
-<h2>Cómo trabajamos</h2>
-<p class="lead">Un proceso corto y con entregables claros. Solo te pedimos una o dos reuniones; el resto lo hacemos nosotros.</p>
+<div class="head"><div><span class="kick">Cómo trabajamos</span><h2>Corto, claro y sin sorpresas</h2></div><p class="lead">Solo te pedimos una o dos reuniones; el resto lo hacemos nosotros.</p></div>
 <div class="steps" id="steps"></div>
-<div class="notes"><span>El precio se cierra tras el diagnóstico</span><span>Semana de prueba</span><span>Sin permanencia</span><span>Los datos son siempre de tu empresa</span></div>
+<div class="notes"><span>Precio cerrado tras el diagnóstico</span><span>Semana de prueba</span><span>Sin permanencia</span><span>Los datos son siempre de tu empresa</span></div>
 </div></section>
 
 <style>
-.cons .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.cons .row{display:flex;flex-wrap:wrap;gap:12px}
-.cons .row span{border-radius:14px;padding:16px 20px;font:700 17px RHD,sans-serif;color:var(--navy);background:linear-gradient(135deg,#f0f1fa,#f7eef5);border:1px solid var(--line)}
-@media(max-width:900px){.cons .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band cons"><div class="in">
-<div><h2>Consultoría para las decisiones importantes</h2>
-<p class="lead">Además del día a día, acompañamos a la gerencia en los momentos que marcan el futuro de la empresa.</p></div>
-<div class="row" id="consRow"></div>
-</div></section>
-
-<style>
-.nos{background:linear-gradient(180deg,#fff,var(--soft))}
-.nos .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
-.nos p{color:var(--mute);max-width:62ch}
-.nos .box{background:var(--navy);color:#fff;border-radius:22px;padding:30px;position:relative;overflow:hidden}
-.nos .box svg.bw{position:absolute;right:-50px;bottom:-70px;width:240px;opacity:.3}
-.nos .box div{position:relative;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)}
-.nos .box div:first-of-type{border-top:0;padding-top:0}
-.nos .box b{display:block;font:700 19px RHD,sans-serif;margin-bottom:2px}
-.nos .box span{color:#cfd4ec;font-size:16px}
+.nos .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}
+.nos .a{border-radius:var(--r);padding:clamp(28px,4vw,48px);background:#fff;border:1px solid var(--line)}
+.nos .a p{color:var(--mute)}
+.nos .b{border-radius:var(--r);padding:clamp(28px,4vw,44px);background:var(--navy);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.nos .b::after{content:"";position:absolute;left:-80px;bottom:-140px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(163,52,137,.5),transparent 65%)}
+.nos .b>div{position:relative;display:flex;gap:16px}
+.nos .b .ico{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.1);color:#9fdcf7}
+.nos .b .ico svg{width:22px;height:22px}
+.nos .b b{display:block;font-size:18px}
+.nos .b .t{color:#c7cbe6;font-size:15.5px}
+.nos .c{grid-column:1/-1;border-radius:var(--r);padding:clamp(26px,3vw,36px);background:linear-gradient(120deg,#eef0fb,#f8ecf5);display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.nos .c h3{margin:0;flex:1 1 260px;font-size:clamp(21px,2.2vw,28px)}
+.nos .c>div{display:flex;flex-wrap:wrap;gap:10px;flex:2 1 420px}
+.nos .c span{background:#fff;border-radius:999px;padding:10px 16px;font-weight:700;color:var(--navy);font-size:15px}
 @media(max-width:900px){.nos .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band nos" id="nosotros"><div class="in">
-<div>
-<h2>Quiénes somos</h2>
+<div class="a">
+<span class="kick">Quiénes somos</span>
+<h2>Gestión y tecnología, en el mismo equipo</h2>
 <p>Carpgestión es una consultora de gestión para pequeñas y medianas empresas. Nacimos haciendo auditoría de procesos y hoy unimos ese análisis con tecnología propia: cuando detectamos una tarea que se puede simplificar, construimos la herramienta que la resuelve.</p>
-<p>Trabajamos junto a la gerencia, como un director financiero externo, para que el empresario se centre en su negocio y mejore márgenes y eficiencia.</p>
-<p>No sustituimos a tu gestoría ni a tu programa de contabilidad: nos conectamos a ellos para que la información fluya sola.</p>
+<p>Trabajamos junto a la gerencia, como un director financiero externo, para que el empresario se centre en su negocio y mejore márgenes y eficiencia. No sustituimos a tu gestoría ni a tu programa: nos conectamos a ellos.</p>
 </div>
-<div class="box">
-<svg class="bw" viewBox="0 0 260 160" aria-hidden="true"><path d="M10 120 C70 40 150 40 250 70" stroke="#7e83bd" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M20 150 C90 90 170 100 250 115" stroke="#9b3082" stroke-width="14" fill="none" stroke-linecap="round"/></svg>
-<div><b>Economista colegiado</b><span>Colegio de Economistas de Asturias, autorizado para presentar documentos por cuenta de terceros.</span></div>
-<div><b>Desarrollo propio</b><span>Diseñamos y mantenemos nuestras aplicaciones, adaptadas a cada cliente.</span></div>
-<div><b>Cerca de ti</b><span>Madrid, Guadalajara y Corredor del Henares. También en remoto.</span></div>
-</div>
+<div class="b" id="cred"></div>
+<div class="c"><h3>Consultoría para las decisiones importantes</h3><div id="consRow"></div></div>
 </div></section>
 
 <style>
-.faq .in{max-width:900px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font:700 19px RHD,sans-serif;color:var(--navy);position:relative}
+.faq{background:#fff}
+.faq .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:start}
+.faq details{border-radius:20px;background:var(--bg);margin-bottom:10px;border:1px solid var(--line);transition:background .2s,box-shadow .2s}
+.faq details[open]{background:#fff;box-shadow:0 14px 30px rgba(14,18,48,.06)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 64px 20px 22px;font-weight:700;font-size:17.5px;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--plum);border-bottom:2.5px solid var(--plum);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-.faq details p{color:var(--mute);margin:0 0 22px}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;margin-top:-16px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:600;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mute);margin:0;padding:0 22px 20px}
+@media(max-width:900px){.faq .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band faq" id="preguntas"><div class="in">
-<h2>Preguntas habituales</h2>
+<div><span class="kick">Preguntas habituales</span><h2>Lo que nos suelen preguntar</h2><p class="lead">¿Tienes otra duda? Llámanos y te la resolvemos.</p></div>
 <div id="faqList"></div>
 </div></section>
 
 <style>
-.con{position:relative;background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#353f74);color:#fff;overflow:hidden}
-.con .wv{position:absolute;inset:auto 0 0 0;width:100%;height:auto;pointer-events:none}
-.con .in{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:start}
-.con h2{color:#fff}
-.con .lead{color:#cfd4ec}
-.ways{display:grid;gap:14px;margin-top:28px}
-.ways a{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.con{background:var(--bg)}
+.cbox{position:relative;border-radius:36px;background:var(--night);color:#fff;padding:clamp(26px,5vw,64px);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.cbox::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(520px 380px at 0% 0%,rgba(26,163,224,.35),transparent 70%),radial-gradient(520px 420px at 100% 100%,rgba(163,52,137,.4),transparent 70%)}
+.cbox .lead{color:#c7cbe6}
+.ways{display:grid;gap:12px;margin-top:30px}
+.ways a{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:16px 18px;transition:background .2s}
 .ways a:hover{background:rgba(255,255,255,.12)}
-.ways small{display:block;color:#b9c0e0;font-size:14px}
-.ways b{font:700 19px RHD,sans-serif;overflow-wrap:anywhere}
-form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,34px);display:grid;gap:16px;box-shadow:0 30px 60px rgba(8,12,35,.35)}
-form h3{color:var(--navy);margin:0}
-label{font-weight:600;font-size:15px;display:grid;gap:6px;color:var(--navy)}
-input,textarea,select{font:16px RHT,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fafbfe;color:var(--ink);min-height:50px;width:100%}
-input:focus,textarea:focus,select:focus{border-color:var(--cyan);outline:none;background:#fff}
+.ways .ico{width:48px;height:48px;border-radius:14px;color:#fff}
+.ways small{display:block;color:#aeb4d8;font-size:13.5px;font-weight:600}
+.ways b{font-size:18px;overflow-wrap:anywhere}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,34px);display:grid;gap:16px}
+form h3{margin:0}
+label{font-weight:600;font-size:14.5px;display:grid;gap:7px;color:var(--navy)}
+input,textarea,select{font:16px PJ,sans-serif;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:52px;width:100%;transition:border-color .2s,background .2s,box-shadow .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);outline:none;background:#fff;box-shadow:0 0 0 4px rgba(26,163,224,.15)}
 textarea{min-height:120px;resize:vertical}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--mute)}
-.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:var(--cyand)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14.5px;color:var(--mute)}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:var(--cyand);box-shadow:none}
 .chk a{color:var(--cyand)}
+form .btn{width:100%}
 #ok{display:none;margin:0;font-weight:600;color:var(--cyand)}
-@media(max-width:900px){.con .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.cbox{grid-template-columns:minmax(0,1fr);border-radius:28px}}
 @media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band con" id="contacto">
-<svg class="wv" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160 C260 90 520 90 760 150 S1160 230 1440 120 L1440 240 L0 240Z" fill="#7e83bd" opacity=".12"/><path d="M0 210 C300 160 560 170 800 200 S1200 230 1440 180 L1440 240 L0 240Z" fill="#9b3082" opacity=".18"/></svg>
-<div class="in">
+<section class="band con" id="contacto"><div class="in"><div class="cbox">
 <div>
+<span class="kick">Contacto</span>
 <h2>Cuéntanos cómo trabajáis</h2>
 <p class="lead">Una primera conversación de 30 minutos, sin compromiso. Te diremos dónde se está yendo el tiempo y qué se puede automatizar.</p>
 <div class="ways">
@@ -367,21 +362,21 @@ textarea{min-height:120px;resize:vertical}
 <label for="int">Me interesa<select id="int"><option>Diagnóstico de procesos</option><option>MiCFO: tesorería y presupuesto</option><option>Escáner de documentos</option><option>Una app a medida</option><option>Soy una gestoría</option><option>Consultoría</option></select></label>
 <label for="msg">Mensaje<textarea id="msg" placeholder="Qué os quita más tiempo, qué programa usáis…"></textarea></label>
 <label class="chk" for="acp"><input type="checkbox" id="acp" required><span>He leído y acepto la <a href="legal.html#privacidad">política de privacidad</a>.</span></label>
-<button class="btn" type="submit">Enviar solicitud</button>
+<button class="btn" type="submit">Enviar solicitud <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 <p id="ok" role="status"></p>
 </form>
-</div></section>
+</div></div></section>
 
 <style>
-footer{background:#fff;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
-footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 40px;align-items:center}
-footer img{height:64px;width:auto}
-footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer{background:var(--bg);font-size:15px;color:var(--mute);padding:0 max(4vw,16px) 40px}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px;border-top:1px solid var(--line);padding-top:30px}
+footer img{height:60px;width:auto}
+footer nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--slate);text-decoration:none;font-weight:600}
 footer a:hover{color:var(--cyand)}
-@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){footer nav{margin-left:0}}
 </style>
-<footer class="band" style="padding-block:36px"><div class="in">
+<footer><div class="in">
 <img src="logo.png" alt="Carpgestión" width="391" height="226">
 <div>Auditoría de procesos · Control financiero · Apps para pymes<br>© <span id="yr">2026</span> Carpgestión</div>
 <nav aria-label="Legal"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a></nav>
@@ -397,7 +392,6 @@ const P={
  euro:'<path d="M17 6.5a7 7 0 1 0 0 11"/><path d="M4 10h9M4 14h9"/>',
  phone:'<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/>',
  link:'<path d="M9 15l6-6"/><path d="M11 6l2-2a4 4 0 0 1 6 6l-2 2M13 18l-2 2a4 4 0 0 1-6-6l2-2"/>',
- folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
  wrench:'<path d="M14.5 5.5a4 4 0 0 0 4.9 4.9l-9.4 9.4a2 2 0 0 1-2.8-2.8l9.4-9.4a4 4 0 0 0-2.1-2.1z"/>',
  car:'<path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v2H3z"/><circle cx="7.5" cy="13" r="1"/><circle cx="16.5" cy="13" r="1"/>',
  home:'<path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/>',
@@ -409,31 +403,34 @@ const P={
  cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
  key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l2 2M15 8l2 2"/>',
  hand:'<path d="M12 21c-4 0-7-3-7-7V9a1.5 1.5 0 0 1 3 0v3V5a1.5 1.5 0 0 1 3 0v6V4a1.5 1.5 0 0 1 3 0v7V6a1.5 1.5 0 0 1 3 0v8c0 4-3 7-8 7z"/>',
- gest:'<path d="M4 20V8l8-5 8 5v12z"/><path d="M9 20v-6h6v6M8 10h8"/>'
+ gest:'<path d="M4 20V8l8-5 8 5v12z"/><path d="M9 20v-6h6v6M8 10h8"/>',
+ badge:'<circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5 5 2.5-1.5-7.5"/>',
+ code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>',
+ pin:'<path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'
 };
-const svg=(k,c)=>`<span class="ico" style="background:${c}"><svg viewBox="0 0 24 24">${P[k]}</svg></span>`;
+const ic=(k,bg,fg)=>`<span class="ico" style="background:${bg};color:${fg}"><svg viewBox="0 0 24 24">${P[k]}</svg></span>`;
+const ck='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const $=id=>document.getElementById(id);
 
+const mq=['Compatible con <b>Sage</b>','Compatible con <b>A3</b>','Compatible con <b>Holded</b>','Compatible con <b>ContaSol</b>','Compatible con <b>ERP propios</b>','Gestorías','Talleres','Instalaciones','Obras y reformas','Transporte','Hostelería','Distribución','Clínicas','Academias'];
+$('mq').innerHTML=[...mq,...mq].map(x=>`<span>${x}</span>`).join('');
+
 $('probGrid').innerHTML=[
- ['clock','#4a5683','La contabilidad va con meses de retraso','La gestoría cierra el trimestre semanas después. Mientras, se decide a ojo: si hay para pagar, si se puede invertir, si el año va bien.'],
- ['docs','#9b3082','Documentos por todas partes','Tickets en la guantera, facturas en el correo, albaranes en papel. Alguien tiene que juntarlos, y suele ser quien menos tiempo tiene.'],
- ['puzzle','#0b6fa3','El programa no llega a todo','Sage, A3 o Holded hacen bien lo suyo, pero hay tareas que siguen en Excel o en una libreta porque el programa no las cubre.']
-].map(p=>`<div class="it">${svg(p[0],p[1])}<h3>${p[2]}</h3><p>${p[3]}</p></div>`).join('');
+ ['clock','#e9ebf8','#4a5683','La contabilidad va con meses de retraso','La gestoría cierra el trimestre semanas después. Mientras, se decide a ojo: si hay para pagar, si se puede invertir, si el año va bien.'],
+ ['docs','#f6e6f2','#a33489','Documentos por todas partes','Tickets en la guantera, facturas en el correo, albaranes en papel. Alguien tiene que juntarlos, y suele ser quien menos tiempo tiene.'],
+ ['puzzle','#e3f3fb','#0b6fa3','El programa no llega a todo','Sage, A3 o Holded hacen bien lo suyo, pero hay tareas que siguen en Excel o en una libreta porque el programa no las cubre.']
+].map(p=>`<div class="pb">${ic(p[0],p[1],p[2])}<h3>${p[3]}</h3><p>${p[4]}</p></div>`).join('');
 
 $('servGrid').innerHTML=[
- ['lupa','#4a5683','Auditoría de procesos','Revisamos con vuestro equipo cómo circulan pedidos, compras, facturas, cobros y pagos. Detectamos duplicidades, esperas y tareas manuales que se pueden eliminar.',['Mapa de procesos actual','Mejoras priorizadas por ahorro','Plan de implantación']],
- ['euro','#9b3082','Control financiero externo','Hacemos de director financiero a tiempo parcial: presupuesto anual, seguimiento de tesorería y desviaciones, y relación con los bancos.',['Presupuesto y seguimiento mensual','Previsión de tesorería semanal','Renovación de pólizas y financiación']],
- ['phone','#0b6fa3','Aplicaciones a medida','Cuando una tarea no la cubre vuestro programa, construimos una app sencilla que la resuelve: para la oficina, el almacén, la furgoneta o el punto de venta.',['Con el logo de tu empresa','Fotos, firma, hora y ubicación','Los datos llegan solos a la oficina']],
- ['link','#7e83bd','Conexión con tu programa','No cambiamos lo que ya funciona. Nuestras herramientas exportan e importan ficheros en el formato de vuestro programa o de vuestra gestoría.',['Sage, A3, Holded, ContaSol y ERP propios','Sin teclear dos veces','La gestoría recibe todo ordenado']]
-].map(s=>`<div class="card"><div class="top">${svg(s[0],s[1])}<h3>${s[2]}</h3></div><p>${s[3]}</p><ul>${s[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+ ['s1','lupa','rgba(255,255,255,.1)','#9fdcf7','Auditoría de procesos','Revisamos con vuestro equipo cómo circulan pedidos, compras, facturas, cobros y pagos. Detectamos duplicidades, esperas y tareas manuales que se pueden eliminar, y os entregamos un plan priorizado.',['Mapa de procesos','Mejoras priorizadas por ahorro','Plan de implantación']],
+ ['s2','euro','#f6e6f2','#a33489','Control financiero externo','Director financiero a tiempo parcial: presupuesto, tesorería y bancos.',['Presupuesto','Tesorería semanal','Pólizas']],
+ ['s3','phone','#e3f3fb','#0b6fa3','Aplicaciones a medida','Cuando una tarea no la cubre vuestro programa, construimos una app sencilla que la resuelve: para la oficina, el almacén, la furgoneta o el punto de venta.',['Con tu logo','Fotos, firma y ubicación','Datos directos a la oficina']],
+ ['s4','link','#ecedfb','#4a5683','Conexión con tu programa','No cambiamos lo que ya funciona. Exportamos e importamos ficheros en el formato de vuestro programa o de vuestra gestoría, para no teclear dos veces.',['Sage','A3','Holded','ContaSol','ERP propio']]
+].map(s=>`<div class="bx ${s[0]}">${ic(s[1],s[2],s[3])}<h3>${s[4]}</h3><p>${s[5]}</p><ul>${s[6].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
-$('prodGrid').innerHTML=[
- ['#1590cc','Tesorería y presupuesto','MiCFO','Tu director financiero en el bolsillo. Cada semana sabes cuánto hay disponible, qué hay que pagar y cómo va el año frente a lo previsto.',['Disponible en bancos y pólizas','Pagos y cobros de la semana','Desviaciones frente al presupuesto','En el ordenador y en el móvil']],
- ['#9b3082','Documentación','Escáner de documentos','Foto al ticket o la factura y listo: la app lee los datos, la archiva en su sitio y la envía a la oficina o a la gestoría.',['Lectura automática de importes y fechas','Tickets, facturas y albaranes','Archivo ordenado por fecha y tipo','Formato listo para importar']],
- ['#7e83bd','A medida','Apps para tu operativa','Pequeñas aplicaciones para tareas concretas, tan fáciles que cualquiera del equipo las usa desde el primer día.',['Partes de trabajo firmados','Compras y entregas con foto','Calendario de obligaciones','Avisos de facturas vencidas']]
-].map(p=>`<div class="pc" style="--c:${p[0]}"><span class="tag">${p[1]}</span><h3>${p[2]}</h3><p>${p[3]}</p><ul>${p[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+document.querySelectorAll('.tc ul').forEach(u=>u.innerHTML=u.dataset.l.split('|').map(x=>`<li>${ck}${x}</li>`).join(''));
 
-const cs=['#4a5683','#9b3082','#0b6fa3','#7e83bd'];
+const cs=[['#e9ebf8','#4a5683'],['#f6e6f2','#a33489'],['#e3f3fb','#0b6fa3'],['#ecedfb','#6b70c4']];
 $('sectGrid').innerHTML=[
  ['gest','Gestorías y asesorías','Tus clientes fotografían tickets y facturas con tu app, y te llegan ordenados.'],
  ['car','Talleres de vehículos','Recepción con fotos y firma, presupuesto aprobado por móvil y aviso de coche listo.'],
@@ -447,23 +444,31 @@ $('sectGrid').innerHTML=[
  ['cap','Academias','Matrículas, asistencia y recibos sin papeles.'],
  ['key','Fincas e inmobiliarias','Incidencias con fotos, seguimiento hasta su cierre y visitas registradas.'],
  ['hand','Servicios a personas','Fichaje en cada domicilio, tareas hechas y aviso a la familia.']
-].map((s,i)=>`<div class="sc">${svg(s[0],cs[i%4])}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+].map((s,i)=>`<div class="sc">${ic(s[0],cs[i%4][0],cs[i%4][1])}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const sg=$('sectGrid'),mv=d=>{const c=sg.querySelector('.sc');sg.scrollBy({left:d*(c.offsetWidth+12),behavior:'smooth'})};
+$('sp').addEventListener('click',()=>mv(-1));$('sn').addEventListener('click',()=>mv(1));
 
 $('steps').innerHTML=[
- ['Semana 1','Diagnóstico','Una o dos visitas para ver cómo trabajáis hoy y dónde se pierden tiempo y dinero.'],
- ['Semana 2','Propuesta','Mejoras priorizadas, qué herramienta hace falta para cada una y su precio cerrado.'],
- ['Semanas 3 a 6','Puesta en marcha','Configuramos MiCFO o vuestra app, la conectamos con vuestro programa y formamos al equipo en su puesto.'],
- ['Cada mes','Seguimiento','Revisión de tesorería y presupuesto con la gerencia, soporte, copias de seguridad y pequeños cambios.']
-].map((s,i)=>`<div class="st"><div class="n">${i+1}</div><small>${s[0]}</small><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+ ['#4a5683','Semana 1','Diagnóstico','Una o dos visitas para ver cómo trabajáis y dónde se pierden tiempo y dinero.'],
+ ['#a33489','Semana 2','Propuesta','Mejoras priorizadas, la herramienta para cada una y su precio cerrado.'],
+ ['#0b6fa3','Semanas 3 a 6','Puesta en marcha','Configuramos la herramienta, la conectamos con vuestro programa y formamos al equipo.'],
+ ['#6b70c4','Cada mes','Seguimiento','Revisión con la gerencia, soporte, copias de seguridad y pequeños cambios.']
+].map((s,i)=>`<div class="st" style="--c:${s[0]}"><div class="n">${i+1}</div><small>${s[1]}</small><h3>${s[2]}</h3><p>${s[3]}</p></div>`).join('');
+
+$('cred').innerHTML=[
+ ['badge','Economista colegiado','Colegio de Economistas de Asturias, autorizado para presentar documentos por cuenta de terceros.'],
+ ['code','Desarrollo propio','Diseñamos y mantenemos nuestras aplicaciones, adaptadas a cada cliente.'],
+ ['pin','Cerca de ti','Madrid, Guadalajara y Corredor del Henares. También en remoto.']
+].map(c=>`<div><span class="ico"><svg viewBox="0 0 24 24">${P[c[0]]}</svg></span><span><b>${c[1]}</b><span class="t">${c[2]}</span></span></div>`).join('');
 
 $('consRow').innerHTML=['Mejora de márgenes y beneficio','Relevo generacional','Crecimiento empresarial','Valoración de sociedades','Acuerdos comerciales y AIE'].map(x=>`<span>${x}</span>`).join('');
 
 $('faqList').innerHTML=[
- ['¿Tengo que cambiar de programa de gestión o de gestoría?','No. Nuestras herramientas cubren lo que vuestro programa no hace y le pasan los datos en el formato que ya importa. Tu gestoría sigue siendo la misma y recibe la documentación más ordenada.'],
+ ['¿Tengo que cambiar de programa o de gestoría?','No. Nuestras herramientas cubren lo que vuestro programa no hace y le pasan los datos en el formato que ya importa. Tu gestoría sigue siendo la misma y recibe la documentación más ordenada.'],
  ['¿Mi equipo sabrá usar la app?','Botones grandes y un paso por pantalla. Formamos a cada persona en su puesto de trabajo.'],
  ['¿Cuánto tiempo me va a quitar?','Solo te pedimos una o dos reuniones. El resto lo hacemos nosotros.'],
  ['¿De quién son los datos?','Siempre de tu empresa, con contrato de encargo del tratamiento conforme a la normativa de protección de datos.'],
- ['¿Cuánto cuesta?','Cada empresa es distinta, así que el precio se cierra después del diagnóstico, cuando sabemos qué necesitáis. Hay un alta inicial y una cuota mensual con soporte.'],
+ ['¿Cuánto cuesta?','Cada empresa es distinta, así que el precio se cierra después del diagnóstico. Hay un alta inicial y una cuota mensual con soporte.'],
  ['¿Y si no funciona?','Tienes una semana de prueba y no hay permanencia.']
 ].map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 
